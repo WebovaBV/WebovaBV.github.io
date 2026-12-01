@@ -1,0 +1,21 @@
+{
+	"name" : "Shared content viewer Webova",
+	"slug" : "Shared-content-viewer-Webova",
+	"author" : "<a href='https://www.webova.nl/'>Webova Nederland B.V.</a>",
+	"author_profile" : "https://www.webova.nl/",
+	"version" : "3.0.0",
+	"download_url" : "https://www.content.webova.nl/plugin/Shared-content-viewer-Webova.zip",
+	"requires" : "3.0",
+	"tested" : "8.2.4",
+	"requires_php" : "7.2",
+	"last_updated" : "2026-03-25 14:40:23",
+	"sections" : {
+		"description": "Webova Nederland B.V. zorgt voor een eenvoudige manier om gedeelde content te publiceren",
+		"installation": " ",
+		"changelog" : "<h4>Release Notes: Version 3.0.0</h4><ul><li>Replaced direct remote file requests with WordPress HTTP API.</li><li>Added request timeouts and JSON Accept headers for external calls.</li><li>Removed error suppression from remote content loading.</li><li>Converted XML parsing to simplexml_load_string for fetched responses.</li></ul>"
+	},
+	"banners" : {
+		"low" : "https://www.content.webova.nl/plugin/banner-772x250.jpg",
+		"high" : "https://www.content.webova.nl/plugin/banner-1544x500.jpg"
+	}
+}
