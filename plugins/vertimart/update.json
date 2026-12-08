@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "download_url": "https://WebovaBV.github.io/plugins/vertimart/Vertimart-integratie.zip",
   "requires_php": "8.1",
   "requires": "7.0.2",
   "tested": "7.1",
-  "last_updated": "2026-09-30 12:16:18 GMT",
+  "last_updated": "2026-12-08 13:52:23 GMT",
   "homepage": "https://www.webova.nl",
-  "changelog": "<h4>1.0.0</h4>\n<ul>\n  <li>Eerste release met de widgets \"Vertimart Patiëntenregistratie\" en \"Vertimart Afspraak maken\".</li>\n  <li>Instellingenpagina voor licentie-ID, subscription key en afspraaktypes, met een knop om de API-verbinding te testen.</li>\n  <li>Locaties en beschikbare tijden worden gecachet.</li>\n  <li>Ondersteuning voor automatische updates via de Webova-updateserver.</li>\n</ul>",
+  "changelog": "<h4>1.1.0</h4>\n<ul>\n  <li>De widget \"Vertimart Patiëntenregistratie\" is nu een Elementor-widget in plaats van een klassieke WordPress-widget.</li>\n  <li>De klassieke widget onder Weergave > Widgets is niet langer beschikbaar. Plaats de widget opnieuw via Elementor.</li>\n</ul>\n\n<h4>1.0.0</h4>\n<ul>\n  <li>Eerste release met de widget \"Vertimart Patiëntenregistratie\".</li>\n  <li>Instellingenpagina voor licentie-ID, subscription key en land, met een knop om de API-verbinding te testen.</li>\n  <li>Locaties worden gecachet.</li>\n  <li>Ondersteuning voor automatische updates via de Webova-updateserver.</li>\n</ul>",
   "icons": {
     "default": "https://webovabv.github.io/banner/icon.png",
     "1x": "https://webovabv.github.io/banner/icon-128x128.png",
